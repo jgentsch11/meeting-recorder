@@ -1,0 +1,4 @@
+# Fictional names used only by the tests.
+Acme Search
+Globex Vault   # trailing comment
+initech

@@ -1,0 +1,23 @@
+# Python / uv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Audio (never kept)
+*.wav
+*.pcm
+
+# Env / credentials
+.env
+.env.*
+*.env
+
+# internal notes, not published
+PLAN.md
+.DS_Store

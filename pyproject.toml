@@ -1,0 +1,22 @@
+[project]
+name = "meeting-recorder"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.44.3",
+    "mlx-whisper>=0.4.3",
+    "pyobjc-core>=13.0",
+    "pyobjc-framework-cocoa>=13.0",
+    "quickmachotkey>=2025.7.28",
+    "silero-vad-lite>=0.4.0",
+]
+
+[tool.uv]
+# mlx-whisper declares torch, but only its model-conversion script imports it.
+# Transcribing pre-converted mlx-community models works without it (verified in step 3).
+exclude-dependencies = ["torch"]
+
+[dependency-groups]
+dev = [
+    "py2app>=0.28.10",
+]

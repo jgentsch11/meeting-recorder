@@ -1,0 +1,7 @@
+# Terms Whisper should spell correctly. One per line; '#' starts a comment.
+# Every term goes into the Whisper prompt (first ~600 characters) and is used
+# to fuzzy-correct near misses. Known misspellings can follow a colon:
+#   Gaia: Gaya, Guya
+Cohesity: Cohesiti, Kohesity, Co-Hesity
+Gaia: Gaya, Guya
+DataProtect: Data Protect, Data-Protect

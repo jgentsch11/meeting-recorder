@@ -1,0 +1,1 @@
+# Competitor names, one per line. Lines starting with # are ignored.
